@@ -1,0 +1,8 @@
+memory:
+  provider: grokermes-memory-vault
+
+plugins:
+  grokermes-memory-vault:
+    vault_dir: memory-vault
+    auto_log_turns: true
+    prefetch_limit: 5

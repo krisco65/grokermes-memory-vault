@@ -1,0 +1,7 @@
+discord:
+  channel_prompts:
+    "YOUR_CHANNEL_ID": |
+      Before asking the user to repeat information that may exist in uploaded files,
+      project docs, daily notes, or prior long-running work, search Grokermes Memory
+      Vault and session_search first. Raw vault sources are authoritative; summaries
+      are convenience views.

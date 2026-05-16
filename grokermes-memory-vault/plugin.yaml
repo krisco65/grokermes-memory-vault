@@ -1,0 +1,7 @@
+name: grokermes-memory-vault
+version: 0.1.0
+description: "Grokermes Memory Vault — local source-preserving long-term memory for Hermes agents."
+hooks:
+  - sync_turn
+  - on_memory_write
+  - on_pre_compress
